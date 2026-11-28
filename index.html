@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="top">
+        <section class="top_menu_main">
+            <div class="top_menu_group">
+                <div class="top_menu_item">
+                    <a class="generic_button" href="mailto:help.me@gmail.com"><img src="images/Mail.jpg" alt="Mail"></a>
+                    <span>help.me@gmail.com</span>
+                </div>
+                <div class="top_menu_item">
+                    <a class="generic_button" href="tel:+380693456764"><img src="images/Phone.png" alt="Call us"></a>
+                    <span>+380 69 345 6764</span>
+                </div>
+            </div>
+            <div class="top_menu_group">
+                <div class="top_menu_item">
+                    <a class="generic_button" href="https://facebook.com" target="_blank"><img src="images/Facebook.png" alt="Facebook"></a>
+                    <a class="generic_button" href="https://twitter.com" target="_blank"><img src="images/Twitter.png" alt="Twitter"></a>
+                    <a class="generic_button" href="https://linkedin.com" target="_blank"><img src="images/LinkedIn.png" alt="LinkedIn"></a>
+                    <a class="generic_button" href="https://pinterest.com" target="_blank"><img src="images/Pinterest.png" alt="Pinterest"></a>
+                </div>
+                <div class="top_menu_item">
+                    <img class="flag" src="images/Flag.png" alt="Flag">
+                    <span>English</span>
+                </div>
+                <div class="top_menu_item">
+                    <a class="generic_button" href="#"><img src="images/Human.jpg" alt="Log in"></a>
+                    <a class="generic_button login_text" href="#">Log in</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="logo_row">
+            <div class="container logo_content">
+                <a href="#top" class="logo">Fashi<span>.</span></a>
+                <form class="search_bar">
+                    <select>
+                        <option>All Categories</option>
+                        <option>Clothes</option>
+                        <option>Bags</option>
+                        <option>Shoes</option>
+                    </select>
+                    <input type="text" placeholder="What do you need?">
+                    <button>Search</button>
+                </form>
+                <div class="cart_area">
+                    <a class="generic_button" href="#women"><img src="images/Heart_icon.png" alt="Wishlist"></a>
+                    <a class="generic_button" href="#deal"><img src="images/Bag_icon.png" alt="Cart"></a>
+                    <span>$150.00</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="nav_bar">
+            <div class="container nav_content">
+                <div class="nav_departments">All departments</div>
+                <nav class="nav_links" id="main_nav">
+                    <a href="#top" class="active">Home</a>
+                    <a href="#women">Shop</a>
+                    <a href="#categories">Collection</a>
+                    <a href="#deal">Blog</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#top">Pages</a>
+                </nav>
+            </div>
+        </section>
+
+        <section class="menu_bar">
+            <div class="container">
+                <a href="#main_nav" class="menu_link">Menu
+                    <img src="images/Menu_icon.png" alt="Menu">
+                </a>
+            </div>
+        </section>
+    </header>
+
+    <section class="block block_hero js_slider" id="home">
+        <button class="arrow arrow_prev">&#8249;</button>
+        <button class="arrow arrow_next">&#8250;</button>
+
+        <div class="container hero_content slide active">
+            <div class="hero_text">
+                <span class="hero_label">Bag, Kids</span>
+                <h1>Black friday</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+                <a href="#categories" class="button">Shop now</a>
+            </div>
+            <div class="hero_image">
+                <img src="images/Boy.png" alt="Boy in a jacket">
+            </div>
+        </div>
+
+        <div class="container hero_content slide">
+            <div class="hero_text">
+                <span class="hero_label">Women, Coats</span>
+                <h1>New season</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+                <a href="#women" class="button">Shop now</a>
+            </div>
+            <div class="hero_image">
+                <img src="images/Woman1.jpg" alt="Woman in a jacket">
+            </div>
+        </div>
+    </section>
+
+    <section class="block block_categories" id="categories">
+        <div class="container cards_row">
+            <a href="#men" class="card card_men">
+                <img src="images/Man1.jpg" alt="Men">
+                <span class="card_label">Men’s</span>
+            </a>
+            <a href="#women" class="card card_women">
+                <img src="images/Woman2.jpg" alt="Women">
+                <span class="card_label">Women’s</span>
+            </a>
+            <a href="#home" class="card card_kids">
+                <img src="images/Girl.png" alt="Kids">
+                <span class="card_label">Kid’s</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="block" id="women">
+        <div class="container products_content">
+            <div class="side_banner">
+                <img src="images/Woman1.jpg" alt="Women's collection">
+                <div class="banner_text">
+                    <h2>Women’s</h2>
+                    <a href="#categories">Discover more</a>
+                </div>
+            </div>
+            <div class="product_area js_slider">
+                <div class="tabs">
+                    <a href="#" class="active">Clothings</a>
+                    <a href="#">HandBag</a>
+                    <a href="#">Shoes</a>
+                    <a href="#">Accessories</a>
+                </div>
+                <div class="pages">
+                    <button class="arrow arrow_prev">&#8249;</button>
+                    <div class="slide cards_row active">
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Puffy.png" alt="Puffy jacket"></div>
+                            <span class="product_cat">Jackets</span>
+                            <h3 class="product_name">Puffy jacket</h3>
+                            <span class="product_price">$13.00</span>
+                        </div>
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Coat.png" alt="Coat"></div>
+                            <span class="product_cat">Coats</span>
+                            <h3 class="product_name">Grey coat</h3>
+                            <span class="product_price">$34.00</span>
+                        </div>
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Handbag.jpg" alt="Handbag"></div>
+                            <span class="product_cat">Bags</span>
+                            <h3 class="product_name">Green handbag</h3>
+                            <span class="product_price">$34.00</span>
+                        </div>
+                    </div>
+                    <div class="slide cards_row">
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Coat.png" alt="Coat"></div>
+                            <span class="product_cat">Coats</span>
+                            <h3 class="product_name">Grey coat</h3>
+                            <span class="product_price">$34.00</span>
+                        </div>
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Handbag.jpg" alt="Handbag"></div>
+                            <span class="product_cat">Bags</span>
+                            <h3 class="product_name">Green handbag</h3>
+                            <span class="product_price">$34.00</span>
+                        </div>
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Puffy.png" alt="Puffy jacket"></div>
+                            <span class="product_cat">Jackets</span>
+                            <h3 class="product_name">Puffy jacket</h3>
+                            <span class="product_price">$13.00</span>
+                        </div>
+                    </div>
+                    <button class="arrow arrow_next">&#8250;</button>
+                </div>
+                <div class="dots">
+                    <button class="dot active"></button>
+                    <button class="dot"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="block block_deal" id="deal">
+        <div class="container deal_content">
+            <div class="deal_text">
+                <h2>Deal of the week</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do ipsum dolor sit amet, consectetur adipisicing elit</p>
+                <div class="deal_price">$35.00 <span>/ HanBag</span></div>
+                <div class="countdown">
+                    <div class="count_box"><strong>30</strong><span>Days</span></div>
+                    <div class="count_box"><strong>02</strong><span>Hrs</span></div>
+                    <div class="count_box"><strong>57</strong><span>Mins</span></div>
+                    <div class="count_box"><strong>04</strong><span>Secs</span></div>
+                </div>
+                <a href="#men" class="button">Shop now</a>
+            </div>
+            <div class="deal_image">
+                <img src="images/Sportsbag.png" alt="Sports bag">
+            </div>
+        </div>
+    </section>
+
+    <section class="block" id="men">
+        <div class="container products_content">
+            <div class="product_area js_slider">
+                <div class="tabs">
+                    <a href="#" class="active">Clothings</a>
+                    <a href="#">HandBag</a>
+                    <a href="#">Shoes</a>
+                    <a href="#">Accessories</a>
+                </div>
+                <div class="pages">
+                    <button class="arrow arrow_prev">&#8249;</button>
+                    <div class="slide cards_row active">
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Shoes.jpg" alt="Shoes"></div>
+                            <span class="product_cat">Shoes</span>
+                            <h3 class="product_name">Black sneakers</h3>
+                            <span class="product_price">$13.00</span>
+                        </div>
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Jacket.jpg" alt="Jacket"></div>
+                            <span class="product_cat">Jackets</span>
+                            <h3 class="product_name">Grey jacket</h3>
+                            <span class="product_price">$34.00</span>
+                        </div>
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Leatherjacket.png" alt="Leather jacket"></div>
+                            <span class="product_cat">Jackets</span>
+                            <h3 class="product_name">Leather jacket</h3>
+                            <span class="product_price">$34.00</span>
+                        </div>
+                    </div>
+                    <div class="slide cards_row">
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Leatherjacket.png" alt="Leather jacket"></div>
+                            <span class="product_cat">Jackets</span>
+                            <h3 class="product_name">Leather jacket</h3>
+                            <span class="product_price">$34.00</span>
+                        </div>
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Shoes.jpg" alt="Shoes"></div>
+                            <span class="product_cat">Shoes</span>
+                            <h3 class="product_name">Black sneakers</h3>
+                            <span class="product_price">$13.00</span>
+                        </div>
+                        <div class="product_card">
+                            <div class="product_img"><img src="images/Jacket.jpg" alt="Jacket"></div>
+                            <span class="product_cat">Jackets</span>
+                            <h3 class="product_name">Grey jacket</h3>
+                            <span class="product_price">$34.00</span>
+                        </div>
+                    </div>
+                    <button class="arrow arrow_next">&#8250;</button>
+                </div>
+                <div class="dots">
+                    <button class="dot active"></button>
+                    <button class="dot"></button>
+                </div>
+            </div>
+            <div class="side_banner">
+                <img src="images/Man2.jpg" alt="Men's collection">
+                <div class="banner_text">
+                    <h2>Men’s</h2>
+                    <a href="#categories">Discover more</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="block block_footer" id="contact">
+        <div class="container">
+            Contact us: <a href="mailto:help.me@gmail.com">help.me@gmail.com</a> | <a href="#top">Back to top</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
